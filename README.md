@@ -2,8 +2,7 @@
 
 Готовая исполняемая версия утилиты **API-Subscribers** для Windows. Программа позволяет быстро анализировать подписчиков и подписки профиля GitHub через официальный API без необходимости устанавливать Python и сторонние библиотеки.
 
-![Uploading image.png…]()
-
+<img width="635" height="18" alt="image" src="https://github.com/user-attachments/assets/bb009b43-5908-4f62-bcef-2c7f29b35b2d" />
 
 ## Возможности
 
